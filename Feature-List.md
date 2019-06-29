@@ -9,7 +9,7 @@ This document describes the features planned for each releases
 * The historical data store is time based and can manage any data.
 * Through the interface of the storage system historical data can be written and read. Large amounts of data can be read via a cursor mechanism.
 * Various storage systems can be connected via a plugin mechanism.
-  * As storage system by default xx is used.
+  * As storage system by default xx is used (Part of the release).
 * The storage system are defined in a configuration file.The configuration module should be so flexible that the configuration can be managed in a later release via the OPC UA interface.
 
 ## OPC UA Client
