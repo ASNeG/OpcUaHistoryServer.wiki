@@ -12,5 +12,8 @@ This document describes the features planned for each releases
   * As storage system by default xx is used.
 
 ## OPC UA Client
+* Monitored Items are used to monitor variables. Changes to a variable are stored in the storage system.
+* Monitored items are used to monitor events. New events are stored in the storage system.
+* Monitored items are defined in a configuration file.
 
 ## OPC UA Server
