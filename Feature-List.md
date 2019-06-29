@@ -21,6 +21,9 @@ This document describes the features planned for each releases
 * The variables monitored by the client are automatically inserted in the OPC UA information model. The variables are grouped by server.
 * Reading historical data about the variables in the OPC UA information model.
 
+## Build and Test
+* The build and the test are done automatically with Jenkins
+
 ## Documentation
 * Overview
 * Installation
