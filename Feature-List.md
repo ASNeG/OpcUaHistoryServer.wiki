@@ -18,3 +18,8 @@ This document describes the features planned for each releases
 * Monitored items are defined in a configuration file.The configuration module should be so flexible that the configuration can be managed in a later release via the OPC UA interface.
 
 ## OPC UA Server
+
+## Documentation
+* Overview
+* Installation
+* Configuration
