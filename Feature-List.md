@@ -18,7 +18,7 @@ This document describes the features planned for each releases
 * Monitored items are defined in a configuration file.The configuration module should be so flexible that the configuration can be managed in a later release via the OPC UA interface.
 
 ## OPC UA Server
-* The variables monitored by the client are automatically inserted in the OPC UA information model. The variables are grouped by server.
+* The variables monitored by the client are automatically inserted in the OPC UA information model. The variables are grouped according to assigned server.
 * Reading historical data about the variables in the OPC UA information model.
 
 ## Build and Test
