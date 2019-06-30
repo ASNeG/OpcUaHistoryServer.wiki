@@ -22,7 +22,7 @@ This document describes the features planned for each releases
 * Reading historical data about the variables in the OPC UA information model.
 
 ## Build and Test
-* The build and the test are done automatically with Jenkins
+* The build, test and the deploy are done automatically with Jenkins
 
 ## Documentation
 * Overview
